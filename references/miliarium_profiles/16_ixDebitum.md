@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@13c2076a8de6bfbe7e6f4bf3449c82a80b2ee3cd miliarium_profiles/16_ixDebitum.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@0a107d5d13a567e4ff087a84dfe0935af991d8e0 miliarium_profiles/16_ixDebitum.md — DO NOT EDIT -->
 # ixDebitum — Slot 16
 
 **Sector:** DeFi Lending Infra

@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@13c2076a8de6bfbe7e6f4bf3449c82a80b2ee3cd 17_faq.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@0a107d5d13a567e4ff087a84dfe0935af991d8e0 17_faq.md — DO NOT EDIT -->
 # FAQ
 
 ## Foundations
@@ -131,7 +131,7 @@ A fee proposal changes a swap fee rate within its immutable band, Miliarium and 
 
 A composition challenge deprecates a Miliarium pool slot and replaces it with an already-deployed candidate pool of the same sector, risk profile, and template role. The proposal must reference the candidate's contract address (specified-pool model). Deposit: 1,000 svZCHF or 1,250 sUSDS. Threshold: 2/3 supermajority, 20% quorum. The slot persists, the pool at the slot can change.
 
-Every deposit is one-sided into Bodensee, non-refundable, denominated in svZCHF or sUSDS (1:1.25 ratio, proposer's choice). Below 20% quorum, the proposal auto-rejects. Governance power requires AuMT staked in a pool that confers weight (an active gauge, plus a gated TVL EMA of at least 10,000 svZCHF for any pool outside the Miliarium), staked continuously until the first epoch boundary at least 14 days after the stake, with a 6-month linear on-ramp to full weight, and any unstake at any time, even 1%, resets that position to zero.
+Every deposit is one-sided into Bodensee, non-refundable, denominated in svZCHF or sUSDS (1:1.25 ratio, proposer's choice). Below 20% quorum, the proposal auto-rejects. Governance power requires AuMT staked in a pool that confers weight (an active gauge, plus a gated TVL EMA at or above the weight floor, at least 10,000 svZCHF and scaled with the slot roster (F-9), for any pool outside the Miliarium), staked continuously until the first epoch boundary at least 14 days after the stake, with a 6-month linear on-ramp to full weight, and any unstake at any time, even 1%, resets that position to zero.
 
 Governance cannot alter the emission schedule, halving math, CCB engine parameters, fee distribution split, Bodensee composition, dampening exponents, eligibility criteria, or any other immutable parameter.
 
@@ -151,11 +151,11 @@ What is NOT permissionless. The 28 Miliarium Aureum slots are locked at launch a
 
 ### Why fourth root, then cube root?
 
-Each pool that confers weight — an active gauge, and for a pool outside the Miliarium a gated TVL EMA of at least 10,000 svZCHF — has weight `(pool_staked_EMA)^(1/4)` in Era 0, transitioning permanently to `^(1/3)` at the first halving block; holders divide their pool's weight pro-rata by their share of its qualified staked LP, scaled by time-in-pool — so splitting a position across wallets changes nothing. Era 0 is when the protocol is still small enough that one whale LP could take most governance power from TVL share alone. The fourth root softens that. By year 4, natural TVL growth has done most of the work. The cube root matches lower capture risk in a larger ecosystem. The transition fires at one block: immutable, no vote.
+Each pool that confers weight — an active gauge, and for a pool outside the Miliarium a gated TVL EMA at or above the weight floor, at least 10,000 svZCHF and scaled with the slot roster (F-9) — has weight `(pool_staked_EMA)^(1/4)` in Era 0, transitioning permanently to `^(1/3)` at the first halving block; holders divide their pool's weight pro-rata by their share of its qualified staked LP, scaled by time-in-pool — so splitting a position across wallets changes nothing. Era 0 is when the protocol is still small enough that one whale LP could take most governance power from TVL share alone. The fourth root softens that. By year 4, natural TVL growth has done most of the work. The cube root matches lower capture risk in a larger ecosystem. The transition fires at one block: immutable, no vote.
 
 ### Are there really no admin keys?
 
-Multisig has emergency-only role for ~12 months (`BLOCKS_PER_YEAR`), then dies permanently, or earlier if governance installs the governance-only authorizer. Contracts become fully immutable—no admin keys, upgrades or key-held authority; a Vault pause set inside the window clears itself at most 90 days after the Vault's pause window ends, and after the window only governance proposals pause and unpause pools, a pause only within the pool's own pause window, four years from the factory's deployment for every pool Aureum's factory creates. Purpose: safe launch then decentralization.
+Multisig has emergency-only role for ~12 months (`BLOCKS_PER_YEAR`), then dies permanently, or earlier if governance installs the governance-only authorizer. Contracts become fully immutable—no admin keys, upgrades or key-held authority; a Vault pause set inside the window clears itself at most 90 days after the Vault's pause window ends, and after the window only governance proposals pause pools and unpause them before their lapse, a pause only within the pool's own pause window, four years from the factory's deployment for every pool Aureum's factory creates, and lapsing a quarter after the latest Pool Pause for it was proposed, when anyone may lift it. Purpose: safe launch then decentralization.
 
 Actions allowed are emergency-only for ~12 months (`BLOCKS_PER_YEAR`), then gone: pausing and unpausing the Vault and entering and clearing recovery mode—pure exploit containment, not operations. No upgrades, fee changes, parameter edits, fund routing, or mandate extension. After that window no key holds any action: governance proposals pause and unpause pools and clear recovery mode, and a keyless trigger puts a pool whose rate read fails into recovery mode and clears it once the rate heals.
 
@@ -175,7 +175,7 @@ Once gauged, the volume floor catches the pool. Months 1 to 3 have no volume lin
 
 If he wash-trades to fake volume, the efficiency tournament caps him at month 13. Efficiency is `(swap_fees + 4626_yield_revenue_to_DAO) / emissions_received`. Inflated TVL makes the denominator huge while real revenue stays near zero. Pools below the 5th percentile cap at 0.1% of total emissions, 5th to 10th at 0.5%, 10th to 15th at 1%. Excess emissions redistribute pro-rata to uncapped pools.
 
-Inflating TVL with his own shitcoin can boost his EMA, but the EMA samples once per day on a 720-block (2.4-hour) TWAP and uses a 60-day EMA horizon with α = 2/61, a half-life of about 21 days. A sudden injection takes weeks to fully register. The bi-weekly CCB multiplier never applies to his pool, only to the 28 Miliarium pools. Anything else competes on raw EMA only.
+Inflating TVL with his own shitcoin can boost his EMA, but the EMA samples once per day on a 720-block (2.4-hour) TWAP and uses a 60-day EMA horizon with α = 2/61, a half-life of about 21 days. A sudden injection takes weeks to fully register. No single day's window can lift his EMA by more than about 30% once it reaches 10,000 svZCHF, or by more than about 3,300 svZCHF below that, and the window that seeds it counts at most 100,000 svZCHF. The bi-weekly CCB multiplier never applies to his pool, only to the 28 Miliarium pools. Anything else competes on raw EMA only.
 
 ### Why is the attack uneconomic even when technically possible?
 
