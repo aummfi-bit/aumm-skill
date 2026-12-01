@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@0a107d5d13a567e4ff087a84dfe0935af991d8e0 16a_security_audits.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@9b99e563fc7b520f6f1b788348db678cac1c4476 16a_security_audits.md — DO NOT EDIT -->
 # Security & Audits
 
 This chapter documents the formal security evaluation of **Seam 1 (Authority and Governance)** for the Aureum Protocol. The evaluation was conducted against a static snapshot of the codebase using the `auditician` automated verification harness alongside manual code review.

@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@0a107d5d13a567e4ff087a84dfe0935af991d8e0 14_ux_ui.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@9b99e563fc7b520f6f1b788348db678cac1c4476 14_ux_ui.md — DO NOT EDIT -->
 # UX / UI — Frontend Requirements
 
 *Dashboard and interface elements for aumm.fi. This is a planning document — no code yet.*
