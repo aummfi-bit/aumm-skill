@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@9b99e563fc7b520f6f1b788348db678cac1c4476 miliarium_profiles/06_ixLibertas.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 miliarium_profiles/06_ixLibertas.md — DO NOT EDIT -->
 # ixLibertas — Slot 06
 
 **Sector:** Routing Infrastructure

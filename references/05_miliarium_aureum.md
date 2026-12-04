@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@9b99e563fc7b520f6f1b788348db678cac1c4476 05_miliarium_aureum.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 05_miliarium_aureum.md — DO NOT EDIT -->
 # The Miliarium Aureum
 
 The 28 pools are pre-defined at launch and locked from block 0.
