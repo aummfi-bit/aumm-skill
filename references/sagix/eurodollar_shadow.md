@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 sagix/eurodollar_shadow.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 sagix/eurodollar_shadow.md — DO NOT EDIT -->
 # The Druid Deep Dive, Episode 9, Part 2: The Eurodollar shadow: when dollars escape their makers
 
 **Canonical source (Sagix Apothecary):** https://www.sagix.io/the-druid-deep-dive-episode-9-part-2-the-eurodollar-shadow-when-dollars-escape-their-makers/

@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 07_miliarium_sectors.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 07_miliarium_sectors.md — DO NOT EDIT -->
 # Sector Taxonomy
 
 *How the 28 Miliarium pools map to a diversified on-chain economy.*

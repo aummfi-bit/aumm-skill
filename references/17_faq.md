@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 17_faq.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 17_faq.md — DO NOT EDIT -->
 # FAQ
 
 ## Foundations

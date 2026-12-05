@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@496f196e405873f71681b3d993c5a905dd6cdb94 09_transitions.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 09_transitions.md — DO NOT EDIT -->
 # Transition Rules
 
 *Timeline from equal emissions through a linear blend to fully automatic CCB.*
