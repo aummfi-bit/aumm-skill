@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 sagix/risk_premium_problem.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@8495df193073cec54e65d6dd8470b2c6dff28776 sagix/risk_premium_problem.md — DO NOT EDIT -->
 # The Risk premium problem
 
 **Canonical source (Sagix Apothecary):** https://www.sagix.io/the-risk-premium-problem/

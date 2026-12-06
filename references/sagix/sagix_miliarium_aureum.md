@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 sagix/sagix_miliarium_aureum.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@8495df193073cec54e65d6dd8470b2c6dff28776 sagix/sagix_miliarium_aureum.md — DO NOT EDIT -->
 # Sagix Miliarium Aureum
 
 **Canonical source (Sagix Apothecary):** https://www.sagix.io/sagix-miliarium-aureum/

@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@66e77dad6513fbab30ecb464ecee8f10f6dc18b0 miliarium_profiles/09_ixAltrix.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@8495df193073cec54e65d6dd8470b2c6dff28776 miliarium_profiles/09_ixAltrix.md — DO NOT EDIT -->
 # ixAltrix — Slot 09
 
 **Sector:** US Fixed Income (high yield)
