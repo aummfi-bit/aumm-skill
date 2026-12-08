@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@e68f584b3ae2b4c43f7106871b679ed9a64ad589 10_constitution.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@2f6ec81bd25f5d24e2b75ac01006a372a10ebac7 10_constitution.md — DO NOT EDIT -->
 # Constitution
 
 *The immutable operating law of Aureum.*
@@ -30,7 +30,7 @@ Aureum is immutable and non-custodial from block 0:
 - no voting over emissions
 - no off-chain dependencies for core operation
 
-All core contracts immutable from block 0. Governance exists for non-emission actions only.
+All core contracts immutable from block 0. Governance exists for non-emission actions only. The single time-boxed exception, the Stage B multisig’s emergency role, is defined and bounded in §xxix.
 
 ### Governance Scope (Non-Emission Only)
 

@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@e68f584b3ae2b4c43f7106871b679ed9a64ad589 02_mental_model.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@2f6ec81bd25f5d24e2b75ac01006a372a10ebac7 02_mental_model.md — DO NOT EDIT -->
 # Aureum Protocol
 
 > **AuMM** is earned by **liquidity**: capital in productive pools, not hashrate or proof-of-work.  
