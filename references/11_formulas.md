@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@a09d51f6d72448fdb229b887f23c0f877ee32c86 11_formulas.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@e68f584b3ae2b4c43f7106871b679ed9a64ad589 11_formulas.md — DO NOT EDIT -->
 # Protocol Formulas
 
 *Every formula governing emission allocation, multiplier adjustment, governance power, and (for non-Miliarium targets) gauge-challenge deposits — organized by protocol phase. **All governance deposits** are **one-sided into der Bodensee Pool**; only amounts differ ([Constitution §xxvii](10_constitution.md)).*
