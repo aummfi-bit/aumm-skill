@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@8495df193073cec54e65d6dd8470b2c6dff28776 miliarium_profiles/01_ixHelvetia.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@a09d51f6d72448fdb229b887f23c0f877ee32c86 miliarium_profiles/01_ixHelvetia.md — DO NOT EDIT -->
 # ixHelvetia — Slot 01
 
 **Sector:** Yield-bearing (Frankencoin money market)  
