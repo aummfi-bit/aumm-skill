@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@2f6ec81bd25f5d24e2b75ac01006a372a10ebac7 miliarium_profiles/11_ixLongus.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@aaff2876a5bbeb65860a09cc1bed32d108395dd9 miliarium_profiles/11_ixLongus.md — DO NOT EDIT -->
 # ixLongus — Slot 11
 
 **Sector:** US Fixed Income (long Treasury)
