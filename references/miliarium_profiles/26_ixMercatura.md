@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@df39853ae559bf264cf708d549ca199d7d020a2b miliarium_profiles/26_ixMercatura.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@128c9c9134877ce5eef70fe3355c4e9c85053829 miliarium_profiles/26_ixMercatura.md — DO NOT EDIT -->
 # ixMercatura — Slot 26
 
 **Sector:** Fintech / Brokers

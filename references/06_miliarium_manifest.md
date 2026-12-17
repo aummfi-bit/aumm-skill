@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@df39853ae559bf264cf708d549ca199d7d020a2b 06_miliarium_manifest.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@128c9c9134877ce5eef70fe3355c4e9c85053829 06_miliarium_manifest.md — DO NOT EDIT -->
 # Miliarium Aureum — Master Registry
 
 *28 Miliarium Aureum slots, locked from block 0. If a token ceases to exist, a Composition Challenge can deprecate the pool and launch a replacement into the same slot via the standard bootstrap path — preserving each pool's function and sector theme.*

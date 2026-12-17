@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@df39853ae559bf264cf708d549ca199d7d020a2b sagix/decentralized_money.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@128c9c9134877ce5eef70fe3355c4e9c85053829 sagix/decentralized_money.md — DO NOT EDIT -->
 # The Druid Deep Dive, Episode 9, Part 1: The bank war: Central vs. decentralized money
 
 **Canonical source (Sagix Apothecary):** https://www.sagix.io/decentralized-money/
