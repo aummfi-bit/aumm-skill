@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@128c9c9134877ce5eef70fe3355c4e9c85053829 16_team.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@0b46bb3ec194c21ed1238d750391067e128e420a 16_team.md — DO NOT EDIT -->
 # Team
 
 > **Aumm.fi is a publication of The Genesis Address Publishing LLC.** The site documents protocol design, governance bounds, and the Miliarium Aureum constellation. It is editorial and research material — not a product offering, not a managed account, and not a solicitation. See the [Disclaimer](#xliii-disclaimer) below.

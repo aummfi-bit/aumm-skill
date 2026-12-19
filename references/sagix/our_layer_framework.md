@@ -1,4 +1,4 @@
-<!-- GENERATED FROM aumm-site@128c9c9134877ce5eef70fe3355c4e9c85053829 sagix/our_layer_framework.md — DO NOT EDIT -->
+<!-- GENERATED FROM aumm-site@0b46bb3ec194c21ed1238d750391067e128e420a sagix/our_layer_framework.md — DO NOT EDIT -->
 # The four-layer framework: a complete liquidity risk assessment for DeFi
 
 **Canonical source (Sagix Apothecary):** https://www.sagix.io/our-layer-framework/
